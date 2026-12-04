@@ -46,8 +46,8 @@
 <rect x='97.64' y='86.78' width='66.44' height='42.21' style='stroke-width: 1.55; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #3A6D99;' />
 <rect x='97.64' y='133.68' width='55.92' height='42.21' style='stroke-width: 1.55; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #3A6D99;' />
 <rect x='97.64' y='180.58' width='44.82' height='42.21' style='stroke-width: 1.55; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #3A6D99;' />
-<rect x='97.64' y='227.48' width='43.43' height='42.21' style='stroke-width: 1.55; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #3A6D99;' />
-<rect x='97.64' y='274.38' width='31.73' height='42.21' style='stroke-width: 1.55; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #3A6D99;' />
+<rect x='97.64' y='227.48' width='43.63' height='42.21' style='stroke-width: 1.55; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #3A6D99;' />
+<rect x='97.64' y='274.38' width='31.93' height='42.21' style='stroke-width: 1.55; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #3A6D99;' />
 <rect x='97.64' y='321.28' width='23.80' height='42.21' style='stroke-width: 1.55; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #3A6D99;' />
 <rect x='97.64' y='368.18' width='18.24' height='42.21' style='stroke-width: 1.55; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #3A6D99;' />
 </g>
@@ -124,7 +124,7 @@
 <text x='90.47' y='112.55' text-anchor='end' style='font-size: 12.80px;fill: #667180; font-family: "Nimbus Sans";' textLength='51.09px' lengthAdjust='spacingAndGlyphs'>unknown</text>
 <text x='90.47' y='65.65' text-anchor='end' style='font-size: 12.80px;fill: #667180; font-family: "Nimbus Sans";' textLength='29.69px' lengthAdjust='spacingAndGlyphs'>white</text>
 <text x='566.84' y='452.37' text-anchor='middle' style='font-size: 16.00px;fill: #5B6770; font-family: "Nimbus Sans";' textLength='62.06px' lengthAdjust='spacingAndGlyphs'>Samples</text>
-<text x='7.97' y='471.99' style='font-size: 11.20px;fill: #5B6770; font-family: "Nimbus Sans";' textLength='567.12px' lengthAdjust='spacingAndGlyphs'>color and texture (card v3+), semicolon lists split. Includes samples with date_complete 26 Jan 2022–30 Nov 2026.</text>
+<text x='7.97' y='471.99' style='font-size: 11.20px;fill: #5B6770; font-family: "Nimbus Sans";' textLength='567.27px' lengthAdjust='spacingAndGlyphs'>color and texture (card v3+), semicolon lists split. Includes samples with date_complete 26 Jan 2022–03 Dec 2026.</text>
 </g>
 </g>
 </svg>
