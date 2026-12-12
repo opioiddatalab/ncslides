@@ -69,7 +69,7 @@
 <polyline points='599.96,60.99 1036.03,60.99 ' style='stroke-width: 1.55; stroke: #EBEBEB; stroke-linecap: butt;' />
 <rect x='599.96' y='39.88' width='396.43' height='42.21' style='stroke-width: 1.55; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #3A6D99;' />
 <rect x='599.96' y='86.78' width='142.29' height='42.21' style='stroke-width: 1.55; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #3A6D99;' />
-<rect x='599.96' y='133.68' width='86.07' height='42.21' style='stroke-width: 1.55; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #3A6D99;' />
+<rect x='599.96' y='133.68' width='95.18' height='42.21' style='stroke-width: 1.55; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #3A6D99;' />
 <rect x='599.96' y='180.58' width='52.53' height='42.21' style='stroke-width: 1.55; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #3A6D99;' />
 <rect x='599.96' y='227.48' width='44.97' height='42.21' style='stroke-width: 1.55; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #3A6D99;' />
 <rect x='599.96' y='274.38' width='38.00' height='42.21' style='stroke-width: 1.55; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #3A6D99;' />
@@ -112,7 +112,7 @@
 <text x='592.78' y='300.15' text-anchor='end' style='font-size: 12.80px;fill: #667180; font-family: "Nimbus Sans";' textLength='19.91px' lengthAdjust='spacingAndGlyphs'>dull</text>
 <text x='592.78' y='253.25' text-anchor='end' style='font-size: 12.80px;fill: #667180; font-family: "Nimbus Sans";' textLength='51.09px' lengthAdjust='spacingAndGlyphs'>unknown</text>
 <text x='592.78' y='206.35' text-anchor='end' style='font-size: 12.80px;fill: #667180; font-family: "Nimbus Sans";' textLength='20.62px' lengthAdjust='spacingAndGlyphs'>fine</text>
-<text x='592.78' y='159.45' text-anchor='end' style='font-size: 12.80px;fill: #667180; font-family: "Nimbus Sans";' textLength='43.47px' lengthAdjust='spacingAndGlyphs'>crystals</text>
+<text x='592.78' y='159.45' text-anchor='end' style='font-size: 12.80px;fill: #667180; font-family: "Nimbus Sans";' textLength='37.06px' lengthAdjust='spacingAndGlyphs'>crystal</text>
 <text x='592.78' y='112.55' text-anchor='end' style='font-size: 12.80px;fill: #667180; font-family: "Nimbus Sans";' textLength='40.72px' lengthAdjust='spacingAndGlyphs'>chunky</text>
 <text x='592.78' y='65.65' text-anchor='end' style='font-size: 12.80px;fill: #667180; font-family: "Nimbus Sans";' textLength='41.78px' lengthAdjust='spacingAndGlyphs'>powder</text>
 <text x='90.47' y='393.95' text-anchor='end' style='font-size: 12.80px;fill: #667180; font-family: "Nimbus Sans";' textLength='24.41px' lengthAdjust='spacingAndGlyphs'>gray</text>
