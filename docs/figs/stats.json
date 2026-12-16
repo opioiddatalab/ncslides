@@ -7,9 +7,9 @@
   "first_date": "26 Jan 2022",
   "latest_date": "15 Dec 2026",
   "latest_date_prior_year": "15 Dec 2025",
-  "run_date": "15 Dec 2026",
-  "generated_at": "Tuesday, December 15, 2026 · 10:03 PM ET",
-  "run_date_prior_year": "15 Dec 2025",
+  "run_date": "16 Dec 2026",
+  "generated_at": "Wednesday, December 16, 2026 · 1:11 PM ET",
+  "run_date_prior_year": "16 Dec 2025",
   "latest_q": "2026Q3",
   "prev_q": "2026Q2",
   "latest_month": "Dec 2026",
@@ -81,7 +81,7 @@
   "dash_overdose_val": "67",
   "dash_overdose_badge": "<p style=\"font-size:24px;font-weight:700;color:#C4453C;background:#FAEBE9;padding:2px 12px;margin:0 0 0 auto\">▲ 23%<\/p>",
   "data_through": "2026-12-15",
-  "built": "2026-12-15T22:03:20-0500",
+  "built": "2026-12-16T13:11:51-0500",
   "figures_made": 55,
   "figures_skipped": []
 }
